@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "subject": "Creative Mathematics",
+    "topic": "Creative Mathematics",
+    "category": "MATHEMATICS",
+    "location": "Hendon",
+    "price": 85,
+    "space": 5,
+    "description": "Discover the beauty of numbers through creative challenges.",
+    "symbol": "∑",
+    "background": "linear-gradient(135deg, #1453a6, #06152f)"
+  },
+  {
+    "id": 2,
+    "subject": "Young Inventors",
+    "topic": "Young Inventors",
+    "category": "TECHNOLOGY",
+    "location": "Camden",
+    "price": 110,
+    "space": 5,
+    "description": "Build, experiment and explore the world of robotics.",
+    "symbol": "⚙",
+    "background": "linear-gradient(135deg, #2687dd, #123e86)"
+  },
+  {
+    "id": 3,
+    "subject": "The Art Studio",
+    "topic": "The Art Studio",
+    "category": "CREATIVE ARTS",
+    "location": "Hampstead",
+    "price": 75,
+    "space": 5,
+    "description": "Explore colour, imagination and artistic expression.",
+    "symbol": "✦",
+    "background": "linear-gradient(135deg, #72b8f5, #174a9b)"
+  },
+  {
+    "id": 4,
+    "subject": "Future Scientists",
+    "topic": "Future Scientists",
+    "category": "SCIENCE",
+    "location": "Wembley",
+    "price": 95,
+    "space": 5,
+    "description": "Discover scientific ideas through exciting experiments.",
+    "symbol": "⚛",
+    "background": "linear-gradient(135deg, #0c3d80, #3485ff)"
+  },
+  {
+    "id": 5,
+    "subject": "Creative Writing",
+    "topic": "Creative Writing",
+    "category": "LITERATURE",
+    "location": "Finchley",
+    "price": 70,
+    "space": 5,
+    "description": "Turn imagination into stories worth sharing.",
+    "symbol": "✎",
+    "background": "linear-gradient(135deg, #1b5ca8, #06152f)"
+  },
+  {
+    "id": 6,
+    "subject": "Digital Creators",
+    "topic": "Digital Creators",
+    "category": "COMPUTING",
+    "location": "Hendon",
+    "price": 120,
+    "space": 5,
+    "description": "Explore coding, digital creativity and problem solving.",
+    "symbol": "{ }",
+    "background": "linear-gradient(135deg, #3485ff, #0b2450)"
+  },
+  {
+    "id": 7,
+    "subject": "Music Explorers",
+    "topic": "Music Explorers",
+    "category": "MUSIC",
+    "location": "Ealing",
+    "price": 90,
+    "space": 5,
+    "description": "Find your rhythm and discover the joy of music.",
+    "symbol": "♫",
+    "background": "linear-gradient(135deg, #1655a5, #73b8f5)"
+  },
+  {
+    "id": 8,
+    "subject": "Junior Architects",
+    "topic": "Junior Architects",
+    "category": "DESIGN",
+    "location": "Barnet",
+    "price": 105,
+    "space": 5,
+    "description": "Design imaginative spaces and bring ideas to life.",
+    "symbol": "△",
+    "background": "linear-gradient(135deg, #0b2450, #2878e3)"
+  },
+  {
+    "id": 9,
+    "subject": "World Explorers",
+    "topic": "World Explorers",
+    "category": "GEOGRAPHY",
+    "location": "Brent Cross",
+    "price": 80,
+    "space": 5,
+    "description": "Explore cultures, countries and our amazing planet.",
+    "symbol": "◎",
+    "background": "linear-gradient(135deg, #73b8f5, #123e86)"
+  },
+  {
+    "id": 10,
+    "subject": "Logic & Chess",
+    "topic": "Logic & Chess",
+    "category": "STRATEGY",
+    "location": "Golders Green",
+    "price": 65,
+    "space": 5,
+    "description": "Develop strategic thinking through chess and puzzles.",
+    "symbol": "♞",
+    "background": "linear-gradient(135deg, #123e86, #06152f)"
+  }
+]
